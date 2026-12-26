@@ -33,28 +33,28 @@
                 <th>Dilawar Khan</th>
                 <th>Lab Technician</th>
             </tr>
-            <tr>
+            <!-- <tr>
                 <th scope="row">2</th>
                 <th>Raunak Chahal</th>
                 <th>Lab Technician</th>
-            </tr>
+            </tr> -->
             <tr>
-                <th scope="row">3</th>
+                <th scope="row">2</th>
                 <th>Deepak Kumar</th>
                 <th>Lab Technician</th>
             </tr>
             <tr>
-                <th scope="row">4</th>
+                <th scope="row">3</th>
                 <th>Garima Chand</th>
                 <th>Lab Technician</th>
             </tr>
             <tr>
-                <th scope="row">5</th>
+                <th scope="row">4</th>
                 <th>Syed Imran Hussain</th>
                 <th>Lab Technician</th>
             </tr>
             <tr>
-                <th scope="row">6</th>
+                <th scope="row">5</th>
                 <th>Akshay Kandwal</th>
                 <th>Lab Technician</th>
             </tr>

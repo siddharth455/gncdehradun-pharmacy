@@ -100,9 +100,9 @@
                                     <li class="nav-item">
                                         <a href="principal-message.php" class="nav-link">Our Leadership</a>
                                     </li>
-                                    <!-- <li class="nav-item">
-                                        <a href="404.php" class="nav-link">Organogram</a>
-                                    </li> -->
+                                    <li class="nav-item">
+                                        <a href="assets/images/organizational-structure-chart.pdf" class="nav-link">Organogram</a>
+                                    </li>
                                     <li class="nav-item">
                                         <a href="approvals.php" class="nav-link">Approvals &amp; Accreditation</a>
                                     </li>

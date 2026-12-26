@@ -12,7 +12,6 @@
 }
 .pictureContainer img {
 	margin: 10px;
-
 }
 
 .pictureContainer_text {
@@ -26,8 +25,46 @@
 	line-height: 1.6;
 }
 
+/* PDF Tabs */
+.approval-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
 
+.approval-tabs button {
+    padding: 10px 30px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    background-color: #1ebeff;
+    color: white;
+}
+
+.approval-tabs button:hover,
+.approval-tabs button.active {
+    background-color: #f56e10;
+}
+
+.pdf-viewer-container {
+    display: none;
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto 40px auto;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.pdf-viewer-container iframe {
+    width: 100%;
+    height: 750px;
+    border: none;
+    display: block;
+}
 </style>
+
 <div class="banner-area about" style="background-image: url(assets/images/banner/3.webp);">
     <div class="d-table">
         <div class="d-table-cell">
@@ -39,6 +76,7 @@
         </div>
     </div>
 </div>
+
 <div class="container-fluid mt-4 mb-5">
     <div class="padding-section-equal-3">
         <div class="container-fluid ">
@@ -97,4 +135,46 @@
         </div>
     </div>
 </div>
+
+<!-- Approval Letters Section -->
+<div class="container-fluid mb-5">
+    <h2 class="text-center mb-4">Approval Letters</h2>
+
+    <div class="approval-tabs">
+        <button id="pciBtn" onclick="showPDF('pci')" class="active">PCI Approval Letter</button>
+        <button id="utuBtn" onclick="showPDF('utu')">UTU Approval Letter</button>
+    </div>
+
+    <div class="pdf-viewer-container" id="pciViewer" style="display: block;">
+        <iframe src="assets/images/new/PCI-letter.pdf" title="PCI Approval Letter"></iframe>
+    </div>
+
+    <div class="pdf-viewer-container" id="utuViewer">
+        <iframe src="assets/images/new/UTU-letter.pdf" title="UTU Approval Letter"></iframe>
+    </div>
+</div>
+
+<script>
+    function showPDF(type) {
+        const pciViewer = document.getElementById('pciViewer');
+        const utuViewer = document.getElementById('utuViewer');
+        const pciBtn = document.getElementById('pciBtn');
+        const utuBtn = document.getElementById('utuBtn');
+
+        if (type === 'pci') {
+            const isVisible = pciViewer.style.display === 'block';
+            pciViewer.style.display = isVisible ? 'none' : 'block';
+            utuViewer.style.display = 'none';
+            pciBtn.classList.toggle('active', !isVisible);
+            utuBtn.classList.remove('active');
+        } else {
+            const isVisible = utuViewer.style.display === 'block';
+            utuViewer.style.display = isVisible ? 'none' : 'block';
+            pciViewer.style.display = 'none';
+            utuBtn.classList.toggle('active', !isVisible);
+            pciBtn.classList.remove('active');
+        }
+    }
+</script>
+
 <?php require "common/footer.php" ?>

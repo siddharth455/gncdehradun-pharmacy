@@ -191,7 +191,7 @@
         </div>
     </div>
 </section>
-<section>
+<!-- <section>
     <h2>Placements</h2>
     <div class="container">
 <div class="button-container">
@@ -746,13 +746,10 @@
         </div>
     </div>
     </div>
-</section>
-<?php require "testimoni.php" ?>
-<?php require "common/footer.php" ?>
-
+</section> -->
 <style>
    .button-container {
-    text-align: center; /* Center the button container */
+    text-align: center;
     margin-top: 20px;
     margin-bottom: 20px;
 }
@@ -760,73 +757,226 @@
 .button-container button {
     padding: 10px 20px;
     font-size: 16px;
-    margin: 0 10px; /* Space between buttons */
+    margin: 0 10px;
     cursor: pointer;
     display: inline-block;
-    background-color: #1ebeff ;
+    background-color: #1ebeff;
     color: white;
+    border: none;
 }
-.button-container button:hover{
-    background-color:#f56e10
+
+.button-container button:hover,
+.button-container button.active {
+    background-color: #f56e10;
 }
-    .batch-list {
-        text-align: center;
-    }
-    h2{
-        text-align: center;
-    }
+
+.batch-list {
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+}
 </style>
 
+<section>
+    <h2>Placements</h2>
+    <div class="container">
+        <div class="button-container">
+            <button id="toggle2025Button">2025 Batch</button>
+            <button id="toggle2024Button">2024 Batch</button>
+            <button id="toggle2023Button">2023 Batch</button>
+            <button id="toggle2022Button">2022 Batch</button>
+        </div>
+        <div class="batch-list">
+
+            <!-- 2025 Batch Table (sheet 21-25) -->
+            <div class="table-container">
+                <table id="batch2025Table" style="display: none;" class="table table-bordered">
+                    <thead>
+                        <tr class="heading">
+                            <th scope="col"><b>Year</b></th>
+                            <th scope="col"><b>Name of student who has been placed</b></th>
+                            <th scope="col"><b>Program graduated from</b></th>
+                            <th scope="col"><b>Year of graduation</b></th>
+                            <th scope="col"><b>Name of the employer</b></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>2025</td><td>AAMIR REHAMAN</td><td>B.Pharm</td><td>2025</td><td>Zydus Lifescience / Telisman HR Solutions</td></tr>
+                        <tr><td>2025</td><td>ABHISHEK KUMAR</td><td>B.Pharm</td><td>2025</td><td>Zydus Lifescience / Telisman HR Solutions</td></tr>
+                        <tr><td>2025</td><td>ABHISHEK YADAV</td><td>B.Pharm</td><td>2025</td><td>Zydus Lifescience / Telisman HR Solutions</td></tr>
+                        <tr><td>2025</td><td>AMIT THAKUR</td><td>B.Pharm</td><td>2025</td><td>Ozone</td></tr>
+                        <tr><td>2025</td><td>ANKIT KUMAR</td><td>B.Pharm</td><td>2025</td><td>Zydus Lifescience / Telisman HR Solutions</td></tr>
+                        <tr><td>2025</td><td>ANKIT NIGAM</td><td>B.Pharm</td><td>2025</td><td>Zydus Lifescience / Telisman HR Solutions</td></tr>
+                        <tr><td>2025</td><td>HARSH GUPTA</td><td>B.Pharm</td><td>2025</td><td>Translumina Therapeutics</td></tr>
+                        <tr><td>2025</td><td>HIMANSHU SHARMA</td><td>B.Pharm</td><td>2025</td><td>Zydus Lifescience / Telisman HR Solutions</td></tr>
+                        <tr><td>2025</td><td>KM SHIVANI</td><td>B.Pharm</td><td>2025</td><td>Zydus Lifescience / Telisman HR Solutions</td></tr>
+                        <tr><td>2025</td><td>MOHD AMJAD</td><td>B.Pharm</td><td>2025</td><td>Zydus Lifescience / Telisman HR Solutions</td></tr>
+                        <tr><td>2025</td><td>MOHD AZHAR</td><td>B.Pharm</td><td>2025</td><td>Zydus Lifescience / Telisman HR Solutions</td></tr>
+                        <tr><td>2025</td><td>MONU</td><td>B.Pharm</td><td>2025</td><td>Zydus Lifescience / Telisman HR Solutions</td></tr>
+                        <tr><td>2025</td><td>NILOY SHARMA</td><td>B.Pharm</td><td>2025</td><td>SH Pharmaceuticals</td></tr>
+                        <tr><td>2025</td><td>RAHUL MAHESWARI</td><td>B.Pharm</td><td>2025</td><td>Nectar Lifesciences Ltd.</td></tr>
+                        <tr><td>2025</td><td>RAJNISH KUMAR PATEL</td><td>B.Pharm</td><td>2025</td><td>Zydus Lifescience / Telisman HR Solutions</td></tr>
+                        <tr><td>2025</td><td>ROHIT MAHESWARI</td><td>B.Pharm</td><td>2025</td><td>Zydus Lifescience / Telisman HR Solutions</td></tr>
+                        <tr><td>2025</td><td>SARTHAK TYAGI</td><td>B.Pharm</td><td>2025</td><td>Premier Nutraceutical Pvt Ltd</td></tr>
+                        <tr><td>2025</td><td>TUSHAR CHAUHAN</td><td>B.Pharm</td><td>2025</td><td>Nectar Lifesciences Ltd.</td></tr>
+                        <tr><td>2025</td><td>Uday Deep Namdev</td><td>B.Pharm</td><td>2025</td><td>Nectar Lifesciences Ltd.</td></tr>
+                        <tr><td>2025</td><td>VIPUL KUMAR</td><td>B.Pharm</td><td>2025</td><td>Translumina Therapeutics</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- 2024 Batch Table (sheet 20-24) -->
+            <div class="table-container">
+                <table id="batch2024Table" style="display: none;" class="table table-bordered">
+                    <thead>
+                        <tr class="heading">
+                            <th scope="col"><b>Year</b></th>
+                            <th scope="col"><b>Name of student who has been placed</b></th>
+                            <th scope="col"><b>Program graduated from</b></th>
+                            <th scope="col"><b>Year of graduation</b></th>
+                            <th scope="col"><b>Name of the employer</b></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>2024</td><td>ANIT KUMAR</td><td>B.Pharm</td><td>2024</td><td>Virtual Physician Scribes India Pvt. Ltd</td></tr>
+                        <tr><td>2024</td><td>ANKUL KUMAR</td><td>B.Pharm</td><td>2024</td><td>Nectar Lifesciences Ltd.</td></tr>
+                        <tr><td>2024</td><td>ARUN THAKUR</td><td>B.Pharm</td><td>2024</td><td>Nectar Lifesciences Ltd.</td></tr>
+                        <tr><td>2024</td><td>HAIDAR ALI</td><td>B.Pharm</td><td>2024</td><td>Virtual Physician Scribes India Pvt. Ltd</td></tr>
+                        <tr><td>2024</td><td>ISHRAT AKBAR</td><td>B.Pharm</td><td>2024</td><td>IDS Infotech</td></tr>
+                        <tr><td>2024</td><td>MOHD SHAHMEER REHMAN</td><td>B.Pharm</td><td>2024</td><td>Nectar Lifesciences Ltd.</td></tr>
+                        <tr><td>2024</td><td>NITISH KUMAR</td><td>B.Pharm</td><td>2024</td><td>Nectar Lifesciences Ltd.</td></tr>
+                        <tr><td>2024</td><td>PRINCE KUMAR</td><td>B.Pharm</td><td>2024</td><td>Virtual Physician Scribes India Pvt. Ltd</td></tr>
+                        <tr><td>2024</td><td>RAHUL KUMAR</td><td>B.Pharm</td><td>2024</td><td>Nectar Lifesciences Ltd.</td></tr>
+                        <tr><td>2024</td><td>SALONI PRIYA</td><td>B.Pharm</td><td>2024</td><td>Virtual Physician Scribes India Pvt. Ltd</td></tr>
+                        <tr><td>2024</td><td>SATYAM KUMAR</td><td>B.Pharm</td><td>2024</td><td>Swarnimaksh Life Sciences Pvt Ltd</td></tr>
+                        <tr><td>2024</td><td>SHENU PRASAD RAM</td><td>B.Pharm</td><td>2024</td><td>Virtual Physician Scribes India Pvt. Ltd</td></tr>
+                        <tr><td>2024</td><td>SHUBHAM SINGH</td><td>B.Pharm</td><td>2024</td><td>Virtual Physician Scribes India Pvt. Ltd</td></tr>
+                        <tr><td>2024</td><td>SUJIT KUMAR</td><td>B.Pharm</td><td>2024</td><td>Swarnimaksh Life Sciences Pvt Ltd</td></tr>
+                        <tr><td>2024</td><td>VAIBHAV VERMA</td><td>B.Pharm</td><td>2024</td><td>Virtual Physician Scribes India Pvt. Ltd</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- 2023 Batch Table (sheet 19-23) -->
+            <div class="table-container">
+                <table id="batch2023Table" style="display: none;" class="table table-bordered">
+                    <thead>
+                        <tr class="heading">
+                            <th scope="col"><b>Year</b></th>
+                            <th scope="col"><b>Name of student who has been placed</b></th>
+                            <th scope="col"><b>Program graduated from</b></th>
+                            <th scope="col"><b>Year of graduation</b></th>
+                            <th scope="col"><b>Name of the employer</b></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>2023</td><td>AATIF SIDDIQUI</td><td>B.Pharm</td><td>2023</td><td>Virtual Physician Scribe</td></tr>
+                        <tr><td>2023</td><td>ABBAS ALAM</td><td>B.Pharm</td><td>2023</td><td>Pathkind Lab</td></tr>
+                        <tr><td>2023</td><td>ADITI</td><td>B.Pharm</td><td>2023</td><td>Indivirtus AB7 Scribing & RCM Pvt. Ltd.</td></tr>
+                        <tr><td>2023</td><td>ADITYA KUMAR</td><td>B.Pharm</td><td>2023</td><td>Indivirtus AB7 Scribing & RCM Pvt. Ltd.</td></tr>
+                        <tr><td>2023</td><td>ALOK KUMAR</td><td>B.Pharm</td><td>2023</td><td>Ved Lifesavers</td></tr>
+                        <tr><td>2023</td><td>AMIT BISWAS</td><td>B.Pharm</td><td>2023</td><td>Virtual Physician Scribe</td></tr>
+                        <tr><td>2023</td><td>ANAND KUMAR PRAJAPATI</td><td>B.Pharm</td><td>2023</td><td>Zydus Lifescience / Telisman HR Solutions</td></tr>
+                        <tr><td>2023</td><td>ANIL ADHIKARI</td><td>B.Pharm</td><td>2023</td><td>Zydus Lifescience / Telisman HR Solutions</td></tr>
+                        <tr><td>2023</td><td>ATUL SHARMA</td><td>B.Pharm</td><td>2023</td><td>Indivirtus AB7 Scribing & RCM Pvt. Ltd.</td></tr>
+                        <tr><td>2023</td><td>BHAVESH BHARTI</td><td>B.Pharm</td><td>2023</td><td>Rhydburg Pharmaceuticals Ltd</td></tr>
+                        <tr><td>2023</td><td>FARAZ IQRAR</td><td>B.Pharm</td><td>2023</td><td>Indivirtus AB7 Scribing & RCM Pvt. Ltd.</td></tr>
+                        <tr><td>2023</td><td>JAYITA BACHHAR</td><td>B.Pharm</td><td>2023</td><td>IDS Infotech Ltd</td></tr>
+                        <tr><td>2023</td><td>MANTU KUMAR JAISWAL</td><td>B.Pharm</td><td>2023</td><td>Hetero Healthcare Limited</td></tr>
+                        <tr><td>2023</td><td>MD. GAZNEE</td><td>B.Pharm</td><td>2023</td><td>Indivirtus AB7 Scribing & RCM Pvt. Ltd.</td></tr>
+                        <tr><td>2023</td><td>MENUKA CHAUDHARY</td><td>B.Pharm</td><td>2023</td><td>Indivirtus AB7 Scribing & RCM Pvt. Ltd.</td></tr>
+                        <tr><td>2023</td><td>MOHD AALAM</td><td>B.Pharm</td><td>2023</td><td>Zydus Lifescience / Telisman HR Solutions</td></tr>
+                        <tr><td>2023</td><td>NAVEEN RAWAT</td><td>B.Pharm</td><td>2023</td><td>Zydus Lifescience / Telisman HR Solutions</td></tr>
+                        <tr><td>2023</td><td>NEELMANI KASHYAP</td><td>B.Pharm</td><td>2023</td><td>Virtual Physician Scribe</td></tr>
+                        <tr><td>2023</td><td>RANJAN RAJ</td><td>B.Pharm</td><td>2023</td><td>Indivirtus AB7 Scribing & RCM Pvt. Ltd.</td></tr>
+                        <tr><td>2023</td><td>RASIKA</td><td>B.Pharm</td><td>2023</td><td>Indivirtus AB7 Scribing & RCM Pvt. Ltd.</td></tr>
+                        <tr><td>2023</td><td>RAUNAK KUMAR PRAJAPATI</td><td>B.Pharm</td><td>2023</td><td>Pathkind Lab</td></tr>
+                        <tr><td>2023</td><td>SANDEEP SINGH</td><td>B.Pharm</td><td>2023</td><td>Nectar Lifesciences Ltd.</td></tr>
+                        <tr><td>2023</td><td>SARTHAK RANA</td><td>B.Pharm</td><td>2023</td><td>Zydus Lifescience / Telisman HR Solutions</td></tr>
+                        <tr><td>2023</td><td>SHAHID ALI</td><td>B.Pharm</td><td>2023</td><td>Zydus Lifescience / Telisman HR Solutions</td></tr>
+                        <tr><td>2023</td><td>SOURAV KUMAR</td><td>B.Pharm</td><td>2023</td><td>Indivirtus AB7 Scribing & RCM Pvt. Ltd.</td></tr>
+                        <tr><td>2023</td><td>SUDANSHU SHARMA</td><td>B.Pharm</td><td>2023</td><td>ARCELI Lifescience Pvt Ltd</td></tr>
+                        <tr><td>2023</td><td>TANSHAVI CHAUHAN</td><td>B.Pharm</td><td>2023</td><td>Virtual Physician Scribe</td></tr>
+                        <tr><td>2023</td><td>USMAN ALI</td><td>B.Pharm</td><td>2023</td><td>Indivirtus AB7 Scribing & RCM Pvt. Ltd.</td></tr>
+                        <tr><td>2023</td><td>VINAY KUMAR</td><td>B.Pharm</td><td>2023</td><td>Zydus Lifescience / Telisman HR Solutions</td></tr>
+                        <tr><td>2023</td><td>ZEESHAN</td><td>B.Pharm</td><td>2023</td><td>Praksahdeep Hospital</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- 2022 Batch Table (unchanged) -->
+            <div class="table-container">
+                <table id="batch2022Table" style="display: none;" class="table table-bordered">
+                    <thead>
+                        <tr class="heading">
+                            <th scope="col"><b>Year</b></th>
+                            <th scope="col"><b>Name of student who has been placed</b></th>
+                            <th scope="col"><b>Program graduated from</b></th>
+                            <th scope="col"><b>Year of graduation</b></th>
+                            <th scope="col"><b>Name of the employer</b></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>2022</td><td>Amaan Ansari</td><td>B.Pharm</td><td>2022</td><td>Lupin</td></tr>
+                        <tr><td>2022</td><td>Amit Kumar</td><td>B.Pharm</td><td>2022</td><td>Indivirtus AB7 Scribing & RCM Pvt. Ltd.</td></tr>
+                        <tr><td>2022</td><td>Chandan Kumar</td><td>B.Pharm</td><td>2022</td><td>Drug Store</td></tr>
+                        <tr><td>2022</td><td>Chinmay Goyel</td><td>B.Pharm</td><td>2022</td><td>Unimedicos</td></tr>
+                        <tr><td>2022</td><td>Iainehskhem Lyngkhoi</td><td>B.Pharm</td><td>2022</td><td>NECLIFE</td></tr>
+                        <tr><td>2022</td><td>Kunal Upmanyu</td><td>B.Pharm</td><td>2022</td><td>NECLIFE</td></tr>
+                        <tr><td>2022</td><td>Mohd Akram</td><td>B.Pharm</td><td>2022</td><td>Mankind</td></tr>
+                        <tr><td>2022</td><td>Mohd Qamar</td><td>B.Pharm</td><td>2022</td><td>NECLIFE</td></tr>
+                        <tr><td>2022</td><td>Mohd Sarim Irfan</td><td>B.Pharm</td><td>2022</td><td>NECLIFE</td></tr>
+                        <tr><td>2022</td><td>Mohit Kumar Modanwal</td><td>B.Pharm</td><td>2022</td><td>NECLIFE</td></tr>
+                        <tr><td>2022</td><td>Motin</td><td>B.Pharm</td><td>2022</td><td>CBR Hospital</td></tr>
+                        <tr><td>2022</td><td>Nayeem Ahmad Sheikh</td><td>B.Pharm</td><td>2022</td><td>NECLIFE</td></tr>
+                        <tr><td>2022</td><td>Nikita Rawat</td><td>B.Pharm</td><td>2022</td><td>NECLIFE</td></tr>
+                        <tr><td>2022</td><td>Rajan Kushwaha</td><td>B.Pharm</td><td>2022</td><td>Pontika Aerotech Limited</td></tr>
+                        <tr><td>2022</td><td>Rohit Giri</td><td>B.Pharm</td><td>2022</td><td>NECLIFE</td></tr>
+                        <tr><td>2022</td><td>Sachin Kumar</td><td>B.Pharm</td><td>2022</td><td>NECLIFE</td></tr>
+                        <tr><td>2022</td><td>Sadam Yousuf Rather</td><td>B.Pharm</td><td>2022</td><td>SD Promo Media</td></tr>
+                        <tr><td>2022</td><td>Sambhav Pathak</td><td>B.Pharm</td><td>2022</td><td>NECLIFE</td></tr>
+                        <tr><td>2022</td><td>Satish Kumar Yadav</td><td>B.Pharm</td><td>2022</td><td>NECLIFE</td></tr>
+                        <tr><td>2022</td><td>Shubham Kumar</td><td>B.Pharm</td><td>2022</td><td>NECLIFE</td></tr>
+                        <tr><td>2022</td><td>Vikash Kumar</td><td>B.Pharm</td><td>2022</td><td>Dr. Laal Hospital</td></tr>
+                        <tr><td>2022</td><td>Vipin Kumar</td><td>B.Pharm</td><td>2022</td><td>NECLIFE</td></tr>
+                        <tr><td>2022</td><td>Sunil Kumar</td><td>B.Pharm</td><td>2022</td><td>NECLIFE</td></tr>
+                        <tr><td>2022</td><td>Ayush Sati</td><td>B.Pharm</td><td>2022</td><td>NECLIFE</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </div>
+</section>
+<?php require "testimoni.php" ?>
+<?php require "common/footer.php" ?>
+
+
+
 <script>
-    document.getElementById('toggle2024Button').addEventListener('click', function() {
-        const batch2024Table = document.getElementById('batch2024Table');
-        if (batch2024Table.style.display === 'none') {
-            batch2024Table.style.display = 'table';
-            this.textContent = '2024 Batch';
-        } else {
-            batch2024Table.style.display = 'none';
-            this.textContent = '2024 Batch';
-        }
-    });
+    const batches = ['2025', '2024', '2023', '2022'];
 
-    document.getElementById('toggle2023Button').addEventListener('click', function() {
-        const batch2023Table = document.getElementById('batch2023Table');
-        if (batch2023Table.style.display === 'none') {
-            batch2023Table.style.display = 'table';
-            this.textContent = '2023 Batch';
-        } else {
-            batch2023Table.style.display = 'none';
-            this.textContent = '2023 Batch';
-        }
-    });
+    function toggleBatch(selectedYear) {
+        batches.forEach(function(year) {
+            const table = document.getElementById('batch' + year + 'Table');
+            const btn = document.getElementById('toggle' + year + 'Button');
+            if (year === selectedYear) {
+                const isVisible = table.style.display === 'table';
+                table.style.display = isVisible ? 'none' : 'table';
+                btn.classList.toggle('active', !isVisible);
+            } else {
+                table.style.display = 'none';
+                btn.classList.remove('active');
+            }
+        });
+    }
 
-    document.getElementById('toggle2022Button').addEventListener('click', function() {
-        const batch2022Table = document.getElementById('batch2022Table');
-        if (batch2022Table.style.display === 'none') {
-            batch2022Table.style.display = 'table';
-            this.textContent = '2022 Batch';
-        } else {
-            batch2022Table.style.display = 'none';
-            this.textContent = '2022 Batch';
-        }
+    batches.forEach(function(year) {
+        document.getElementById('toggle' + year + 'Button').addEventListener('click', function() {
+            toggleBatch(year);
+        });
     });
 </script>
 
-<thead>
-    <tr class="heading">
-        <th scope="col"><b>Year</b></th>
-        <th scope="col"><b>Name of student who has been placed</b></th>
-        <th scope="col"><b>Program graduated from</b></th>
-        <th scope="col"><b>Year of Graduation</b></th>
-        <th scope="col"><b>Name of the Employer</b></th>
-    </tr>
-</thead>
-<tbody>
-    <tr>
-        <td>2024</td>
-        <td>ALOK PANDEY</td>
-        <td>B.Pharm</td>
-        <td>2024</td>
-        <td>NECLIFE</td>
-    </tr>
-</tbody>

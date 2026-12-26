@@ -75,102 +75,92 @@
             </tr>
             <tr>
                 <th scope="row">10</th>
-                <th>Kashif Hussain</th>
-                <td>Associate Professor</td>
-            </tr>
-            <tr>
-                <th scope="row">11</th>
                 <th>Archana Rautela</th>
                 <td>Associate Professor</td>
             </tr>
             <tr>
-                <th scope="row">12</th>
+                <th scope="row">11</th>
                 <th>Gulfsha Parveen</th>
                 <td>Associate Professor</td>
             </tr>
             <tr>
-                <th scope="row">13</th>
+                <th scope="row">12</th>
                 <th>REKHA PAL</th>
                 <td>Assistant Professor</td>
             </tr>
 
              <tr>
-                <th scope="row">14</th>
+                <th scope="row">13</th>
                 <th>Anisha arya</th>
                 <td>Assistant Professor</td>
             </tr>
             <tr>
-                <th scope="row">15</th>
+                <th scope="row">14</th>
                 <th>CHETAN SINGH</th>
                 <td>Assistant Professor</td>
             </tr>
             <tr>
-                <th scope="row">16</th>
+                <th scope="row">15</th>
                 <th>SONU</th>
                 <td>Assistant Professor</td>
             </tr>
             <tr>
-                <th scope="row">17</th>
+                <th scope="row">16</th>
                 <th>Prashant Kumar</th>
                 <td>Assistant Professor</td>
             </tr>
             <tr>
-                <th scope="row">18</th>
-                <th>Dr. Pankhuri Hans</th>
-                <td>Professor</td>
-            </tr>
-            <tr>
-                <th scope="row">19</th>
+                <th scope="row">17</th>
                 <th>RamKishor Kushwaha</th>
                 <td>Associate Professor</td>
             </tr>
             <tr>
-                <th scope="row">20</th>
+                <th scope="row">18</th>
                 <th>Sunil Datt Belwal</th>
                 <td>Associate Professor</td>
             </tr>
             <tr>
-                <th scope="row">21</th>
+                <th scope="row">19</th>
                 <th>Durgesh Kumar Dubey</th>
                 <td>Assistant Professor </td>
             </tr>
             <tr>
-                <th scope="row">22</th>
+                <th scope="row">20</th>
                 <th>Manoj Singh</th>
                 <td>Associate Professor</td>
             </tr>
             <tr>
-                <th scope="row">23</th>
+                <th scope="row">21</th>
                 <th>Saurabh Pant</th>
                 <td>Associate Professor</td>
             </tr>
             <tr>
-                <th scope="row">24</th>
+                <th scope="row">22</th>
                 <th>Nidhi Chatterjee</th>
                 <td>Associate Professor</td>
             </tr>
             <tr>
-                <th scope="row">25</th>
+                <th scope="row">23</th>
                 <th>Tarun Kumar Verma</th>
                 <td>Assistant Professor</td>
             </tr>
             <tr>
-                <th scope="row">26</th>
+                <th scope="row">24</th>
                 <th>Nagma Kumari</th>
                 <td>Associate Professor</td>
             </tr>
             <tr>
-                <th scope="row">27</th>
+                <th scope="row">25</th>
                 <th>Mohd. Rizvan</th>
                 <td>Assistant Professor</td>
             </tr>
             <tr>
-                <th scope="row">28</th>
+                <th scope="row">26</th>
                 <th>Aashtha Singh</th>
                 <td>Lecturer</td>
             </tr>
             <tr>
-                <th scope="row">29</th>
+                <th scope="row">27</th>
                 <th>Gufran</th>
                 <td>Lecturer</td>
             </tr>
